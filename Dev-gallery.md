@@ -1,4 +1,4 @@
-###Mar 7, 2016 [[web](/bchean/youtube-buddy-web-dev/commit/d0e371ea1a1d3e4b10ac7ddba0820e0487bae031)]
+###Feb 28, 2016 [[web](/bchean/youtube-buddy-web-dev/commit/d0e371ea1a1d3e4b10ac7ddba0820e0487bae031)]
 
 React-based components and a more visually-intuitive design. Barebones styling.
 
