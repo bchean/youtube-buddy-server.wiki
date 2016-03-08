@@ -1,8 +1,8 @@
 ###Mar 7, 2016 [[web](/bchean/youtube-buddy-web-dev/commit/d0e371ea1a1d3e4b10ac7ddba0820e0487bae031)]
 
-https://drive.google.com/open?id=0B7BJKBnfiwgXdUNqeWJKRlM1c00
-
 React-based components and a more visually-intuitive design. Barebones styling.
+
+https://drive.google.com/open?id=0B7BJKBnfiwgXdUNqeWJKRlM1c00
 
 ###Feb 14, 2016 [[server](/bchean/youtube-buddy-server/commit/03f6ea663dc7783c6b2cb686884cd35ee87ed4e1)]
 
